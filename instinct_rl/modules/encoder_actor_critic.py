@@ -139,7 +139,7 @@ class EncoderActorCriticMixin:
                         self,
                         observations,
                         "/tmp/encoder_actor_critic.onnx",
-                        input_names=["input"],
+                        input_names=["obs"],
                         output_names=["output"],
                         dynamo=True,
                         opset_version=18,
